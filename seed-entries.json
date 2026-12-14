@@ -1,0 +1,1938 @@
+[
+  {
+    "id": "seed-1",
+    "audience": "public",
+    "title": "Admissions deadline",
+    "content": "Undergraduate admissions applications are due by March 15th each year. Late applications are considered only on a case-by-case basis.",
+    "keywords": [
+      "apply",
+      "application",
+      "deadline",
+      "admission"
+    ]
+  },
+  {
+    "id": "seed-2",
+    "audience": "public",
+    "title": "Campus location",
+    "locationId": "loc-1",
+    "content": "The main campus is PESCE, Mandya, Karnataka. Visitor parking is available near the main gate, next to the admissions building.",
+    "keywords": [
+      "address",
+      "location",
+      "parking",
+      "directions"
+    ]
+  },
+  {
+    "id": "seed-3",
+    "audience": "user",
+    "title": "Exam timetable",
+    "content": "Semester exam timetables are published on the student portal two weeks before finals week. Your ID card is required for entry to the exam hall.",
+    "keywords": [
+      "exam",
+      "timetable",
+      "finals",
+      "schedule"
+    ]
+  },
+  {
+    "id": "seed-4",
+    "audience": "user",
+    "title": "Library hours (students)",
+    "content": "The library is open 24/7 for enrolled students during term time using your student ID for after-hours access. It closes at 9 PM for the general public.",
+    "keywords": [
+      "library",
+      "hours",
+      "study"
+    ]
+  },
+  {
+    "id": "seed-5",
+    "audience": "public",
+    "title": "Principal",
+    "content": "The Principal of PESCE Mandya is Dr. Vinay S.",
+    "keywords": [
+      "principal",
+      "head",
+      "leadership",
+      "who is the principal"
+    ]
+  },
+  {
+    "id": "seed-6",
+    "audience": "public",
+    "title": "Governing Council & Trust",
+    "content": "PESCE Mandya is run by the People's Education Society Trust (PET), chaired by Sri K S Vijayananada. The college's Governing Council includes Trust members, AICTE/UGC/VTU nominees, and staff representatives.",
+    "keywords": [
+      "governing council",
+      "trust",
+      "management",
+      "chairman",
+      "pet"
+    ]
+  },
+  {
+    "id": "seed-7",
+    "audience": "public",
+    "title": "Contact information",
+    "content": "Address: K V Shankaragowda Rd, PES College Campus, Mandya, Karnataka 571401. Phone: 9448282588 / 08232 220043. Email: admissions@pesce.ac.in.",
+    "keywords": [
+      "contact",
+      "phone",
+      "email",
+      "address",
+      "reach"
+    ]
+  },
+  {
+    "id": "seed-8",
+    "audience": "public",
+    "title": "Departments & programs",
+    "content": "PESCE Mandya offers undergraduate (B.E.) programs in Automobile, Civil, Computer Science & Engineering (plus AI & ML, Data Science, and Business Systems variants), Electronics & Communication (including VLSI Design), Electrical & Electronics, Industrial & Production, Information Science, Mechanical, and Robotics & AI Engineering. Postgraduate (M.Tech) programs include CSE, Machine Design, VLSI & Embedded Systems, and Civil (CAD), plus MCA, MBA, and Ph.D programs.",
+    "keywords": [
+      "department",
+      "branch",
+      "course",
+      "program",
+      "stream",
+      "major"
+    ]
+  },
+  {
+    "id": "seed-9",
+    "audience": "public",
+    "title": "Campus facilities",
+    "content": "Facilities at PESCE Mandya include a library, bank ATM, hostels, canteen, dispensary, a cooperative society, sports facilities, secure campus, and a guest house.",
+    "keywords": [
+      "facilities",
+      "hostel",
+      "canteen",
+      "library",
+      "sports",
+      "atm",
+      "dispensary"
+    ]
+  },
+  {
+    "id": "seed-10",
+    "audience": "public",
+    "title": "Placements",
+    "content": "PESCE Mandya has placement partnerships with companies including TCS, Accenture, Amazon, Amadeus, Byju's, Flipkart, and Cisco, among others. Recent graduates have been placed at companies such as Toyotetsu India and Travancore Cochin Chemicals, across multiple branches.",
+    "keywords": [
+      "placement",
+      "jobs",
+      "companies",
+      "recruiters",
+      "package"
+    ]
+  },
+  {
+    "id": "seed-11",
+    "audience": "public",
+    "title": "Recent achievements & rankings",
+    "content": "PESCE Mandya was ranked 117th overall in the India Today Survey (Aug 2026) and recognized in Outlook Rankings. The college has received multiple NAIN 2.0 grants (several lakhs each) across departments including AI & ML, Computer Science, and Information Science, and is now recognized as a WDSAI Approved Institution.",
+    "keywords": [
+      "ranking",
+      "achievement",
+      "award",
+      "grant",
+      "nain",
+      "outlook",
+      "india today"
+    ]
+  },
+  {
+    "id": "seed-12",
+    "audience": "public",
+    "title": "Recent events & workshops",
+    "content": "Recent campus activity includes a Two-Day National Level Workshop on Agentic AI, the Final Year Students Project Exhibition, multiple Faculty Development Programs (FDPs) including one on ASIC Design Flow, skill development programs on Python, SQL, and Power BI, and a Convocation / Certification Ceremony.",
+    "keywords": [
+      "events",
+      "workshop",
+      "fdp",
+      "exhibition",
+      "convocation",
+      "skill development"
+    ]
+  },
+  {
+    "id": "seed-13",
+    "audience": "public",
+    "title": "Industry partnerships (MoUs)",
+    "content": "PESCE Mandya holds Memorandums of Understanding (MoUs) with organizations including ANNAM.AI, Youth for Seva, and MongoDB, supporting student training, certification, and collaborative projects.",
+    "keywords": [
+      "mou",
+      "partnership",
+      "industry",
+      "collaboration",
+      "annam",
+      "mongodb"
+    ]
+  },
+  {
+    "id": "seed-14",
+    "audience": "public",
+    "title": "Social media & online presence",
+    "content": "PESCE Mandya is on Twitter/X, YouTube, Facebook, and Instagram (@pesmandya), and LinkedIn. The official website is pesce.ac.in.",
+    "keywords": [
+      "social media",
+      "instagram",
+      "facebook",
+      "youtube",
+      "linkedin",
+      "website"
+    ]
+  },
+  {
+    "id": "faculty-cse-1",
+    "audience": "public",
+    "title": "Dr. M C Padma",
+    "content": "Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: padmamc@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/26.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. M C Padma.jpg",
+    "keywords": [
+      "dr. m c padma",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-2",
+    "audience": "public",
+    "title": "Dr. Vinay S",
+    "content": "Principal & Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: vinay@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/210.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Vinay S.jpg",
+    "keywords": [
+      "dr. vinay s",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-3",
+    "audience": "public",
+    "title": "Dr H.P Mohan Kumar",
+    "content": "Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: mohankumar@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/236.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr H.P Mohan Kumar.jpg",
+    "keywords": [
+      "dr h.p mohan kumar",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-4",
+    "audience": "public",
+    "title": "Dr. Nagarathna",
+    "content": "Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: nagarathna@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/113.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Nagarathna.jpg",
+    "keywords": [
+      "dr. nagarathna",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-5",
+    "audience": "public",
+    "title": "Dr. Anitha M L",
+    "content": "Professor and HOD, Department of Computer Science & Engineering, PESCE Mandya. Email: anithaml@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/310.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Anitha M L.jpg",
+    "keywords": [
+      "dr. anitha m l",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-6",
+    "audience": "public",
+    "title": "Prasanna. P",
+    "content": "Associate Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: shivz3@yahoo.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/115.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Prasanna. P.jpg",
+    "keywords": [
+      "prasanna. p",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-7",
+    "audience": "public",
+    "title": "Dr. Veena M",
+    "content": "Associate Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: mveenakemps@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/117.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Veena M.jpg",
+    "keywords": [
+      "dr. veena m",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-8",
+    "audience": "public",
+    "title": "Dr. Prasanna Kumar R.S",
+    "content": "Associate Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: prasannapesce@yahoo.co.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/118.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Prasanna Kumar R.S.jpg",
+    "keywords": [
+      "dr. prasanna kumar r.s",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-9",
+    "audience": "public",
+    "title": "Dr. Girish Babu MC",
+    "content": "Associate Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: mcgirishbabu@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/123.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Girish Babu MC.jpg",
+    "keywords": [
+      "dr. girish babu mc",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-cse-10",
+    "audience": "public",
+    "title": "Dr. H R Divakar",
+    "content": "Associate Professor, Department of Computer Science & Engineering, PESCE Mandya. Email: divakarhr@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/3/faculty/343.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. H R Divakar.jpg",
+    "keywords": [
+      "dr. h r divakar",
+      "computer science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-1",
+    "audience": "public",
+    "title": "Dr. S. Ghanaraja",
+    "content": "Professor, Department of Mechanical Engineering, PESCE Mandya. Email: ghanarajas@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/32.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. S. Ghanaraja.jpg",
+    "keywords": [
+      "dr. s. ghanaraja",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-2",
+    "audience": "public",
+    "title": "Dr. Rudresh Addamani",
+    "content": "Professor, Department of Mechanical Engineering, PESCE Mandya. Email: rudreshaddamani@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/172.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Rudresh Addamani.jpg",
+    "keywords": [
+      "dr. rudresh addamani",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-3",
+    "audience": "public",
+    "title": "Dr. H M Nanjundaswamy",
+    "content": "Professor, Department of Mechanical Engineering, PESCE Mandya. Email: hmnanjundaswamy@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/347.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. H M Nanjundaswamy.jpg",
+    "keywords": [
+      "dr. h m nanjundaswamy",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-4",
+    "audience": "public",
+    "title": "Dr. Mahendra Babu K J",
+    "content": "Professor, Department of Mechanical Engineering, PESCE Mandya. Email: mahendrababukj@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/173.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Mahendra Babu K J.jpg",
+    "keywords": [
+      "dr. mahendra babu k j",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-5",
+    "audience": "public",
+    "title": "Ganapathy Bawge",
+    "content": "Associate Professor, Department of Mechanical Engineering, PESCE Mandya. Email: ganapathybawge@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/174.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Ganapathy Bawge.jpg",
+    "keywords": [
+      "ganapathy bawge",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-6",
+    "audience": "public",
+    "title": "Dr. Srinivasa M R",
+    "content": "Associate Professor and HOD, Department of Mechanical Engineering, PESCE Mandya. Email: srinivasamr@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/175.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Srinivasa M R.jpg",
+    "keywords": [
+      "dr. srinivasa m r",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-7",
+    "audience": "public",
+    "title": "Dr. S V Anil Kumar",
+    "content": "Professor, Department of Mechanical Engineering, PESCE Mandya. Email: svanil999@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/176.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. S V Anil Kumar.jpg",
+    "keywords": [
+      "dr. s v anil kumar",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-8",
+    "audience": "public",
+    "title": "V. C. Chandra Shekara",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: vccc13@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/177.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "V. C. Chandra Shekara.jpg",
+    "keywords": [
+      "v. c. chandra shekara",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-9",
+    "audience": "public",
+    "title": "T M Devegowda",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: devegowdatm@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/178.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "T M Devegowda.jpg",
+    "keywords": [
+      "t m devegowda",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-10",
+    "audience": "public",
+    "title": "Dr. Mohammad Rafi H Kerur",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: mhkerur@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/179.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Mohammad Rafi H Kerur.jpg",
+    "keywords": [
+      "dr. mohammad rafi h kerur",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-11",
+    "audience": "public",
+    "title": "Dr. Sadashiva M",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: sadashivam@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/180.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Sadashiva M.jpg",
+    "keywords": [
+      "dr. sadashiva m",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-12",
+    "audience": "public",
+    "title": "Dr. Pavan K N",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: pavankn@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/181.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Pavan K N.jpg",
+    "keywords": [
+      "dr. pavan k n",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-13",
+    "audience": "public",
+    "title": "M. Sreenivasa",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: msreenivasa@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/348.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "M. Sreenivasa.jpg",
+    "keywords": [
+      "m. sreenivasa",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-14",
+    "audience": "public",
+    "title": "Dr. Gurupavan H R",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: gpavan1989@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/182.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Gurupavan H R.jpg",
+    "keywords": [
+      "dr. gurupavan h r",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-15",
+    "audience": "public",
+    "title": "Dr. Rupesh S",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: mailtorupeshs@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/183.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Rupesh S.jpg",
+    "keywords": [
+      "dr. rupesh s",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-16",
+    "audience": "public",
+    "title": "Dr. Vikram C.K",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: vikramvilas84@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/185.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Vikram C.K.jpg",
+    "keywords": [
+      "dr. vikram c.k",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-17",
+    "audience": "public",
+    "title": "Dr. Raghavendra S",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: raghavendras@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/186.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Raghavendra S.jpg",
+    "keywords": [
+      "dr. raghavendra s",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-18",
+    "audience": "public",
+    "title": "Syed Imran Ali",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: syedimranali@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/187.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Syed Imran Ali.jpg",
+    "keywords": [
+      "syed imran ali",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-19",
+    "audience": "public",
+    "title": "Somashekar B R",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: vijayvijay.oct20@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/188.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Somashekar B R.jpg",
+    "keywords": [
+      "somashekar b r",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-20",
+    "audience": "public",
+    "title": "Doddaswamy V",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: doddaswamyv@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/189.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Doddaswamy V.jpg",
+    "keywords": [
+      "doddaswamy v",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-21",
+    "audience": "public",
+    "title": "Pavan Krishna K",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: pavankrishnak@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/364.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Pavan Krishna K.jpg",
+    "keywords": [
+      "pavan krishna k",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-22",
+    "audience": "public",
+    "title": "Avinash M",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: mandyaavinash@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/194.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Avinash M.jpg",
+    "keywords": [
+      "avinash m",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-23",
+    "audience": "public",
+    "title": "Dr. Srikanthshekar K C",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: shekarsrikanthkc@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/193.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Srikanthshekar K C.jpg",
+    "keywords": [
+      "dr. srikanthshekar k c",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-mech-24",
+    "audience": "public",
+    "title": "Anand K",
+    "content": "Assistant Professor, Department of Mechanical Engineering, PESCE Mandya. Email: anand08.k@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/10/faculty/196.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Anand K.jpg",
+    "keywords": [
+      "anand k",
+      "mechanical engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-1",
+    "audience": "public",
+    "title": "Dr. D.S. Sandeep Kumar",
+    "content": "Associate Professor & HOD, Department of Civil Engineering, PESCE Mandya. Email: sandeepmandya@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/204.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. D.S. Sandeep Kumar.jpg",
+    "keywords": [
+      "dr. d.s. sandeep kumar",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-2",
+    "audience": "public",
+    "title": "R K Kumara Swamy",
+    "content": "Associate Professor, Department of Civil Engineering, PESCE Mandya. Email: Poornarama68@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/86.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "R K Kumara Swamy.jpg",
+    "keywords": [
+      "r k kumara swamy",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-3",
+    "audience": "public",
+    "title": "Dr. H.C. Chowde Gowda",
+    "content": "Associate Professor, Department of Civil Engineering, PESCE Mandya. Email: hcgowda26@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/92.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. H.C. Chowde Gowda.jpg",
+    "keywords": [
+      "dr. h.c. chowde gowda",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-4",
+    "audience": "public",
+    "title": "Dr. S. Naveen Kumar",
+    "content": "Associate Professor, Department of Civil Engineering, PESCE Mandya. Email: naveenkumar.dec02@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/93.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. S. Naveen Kumar.jpg",
+    "keywords": [
+      "dr. s. naveen kumar",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-5",
+    "audience": "public",
+    "title": "Dr. Shivaraj G Nayak",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: shivaraj.msrit@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/94.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Shivaraj G Nayak.jpg",
+    "keywords": [
+      "dr. shivaraj g nayak",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-6",
+    "audience": "public",
+    "title": "Pradeep S",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: pradeep@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/318.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Pradeep S.jpg",
+    "keywords": [
+      "pradeep s",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-7",
+    "audience": "public",
+    "title": "Akshay V",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: akshay@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/319.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Akshay V.jpg",
+    "keywords": [
+      "akshay v",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-8",
+    "audience": "public",
+    "title": "Dr. P.S. Lakshmi",
+    "content": "Associate Professor, Department of Civil Engineering, PESCE Mandya. Email: lakshmips114@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/95.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. P.S. Lakshmi.jpg",
+    "keywords": [
+      "dr. p.s. lakshmi",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-9",
+    "audience": "public",
+    "title": "Dr. Poorna Prajna S",
+    "content": "Associate Professor, Department of Civil Engineering, PESCE Mandya. Email: aviprajna26@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/97.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Poorna Prajna S.jpg",
+    "keywords": [
+      "dr. poorna prajna s",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-10",
+    "audience": "public",
+    "title": "H.R. Shyam Prasad",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: hrshyamprasad@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/96.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "H.R. Shyam Prasad.jpg",
+    "keywords": [
+      "h.r. shyam prasad",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-11",
+    "audience": "public",
+    "title": "Divyashree M",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: ddivs.m@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/98.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Divyashree M.jpg",
+    "keywords": [
+      "divyashree m",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-12",
+    "audience": "public",
+    "title": "Madhusudhan M S",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: madhusudhanms@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/99.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Madhusudhan M S.jpg",
+    "keywords": [
+      "madhusudhan m s",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-13",
+    "audience": "public",
+    "title": "Ashwini B",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: ashwinib495@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/101.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Ashwini B.jpg",
+    "keywords": [
+      "ashwini b",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-14",
+    "audience": "public",
+    "title": "Chethana C P",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: Chethanagowda1996@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/106.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Chethana C P.jpg",
+    "keywords": [
+      "chethana c p",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-15",
+    "audience": "public",
+    "title": "Kavya S B",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: Kavyakanasu5@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/107.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Kavya S B.jpg",
+    "keywords": [
+      "kavya s b",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-16",
+    "audience": "public",
+    "title": "Santhosh Kumar C V",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: santhugagan25@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/108.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Santhosh Kumar C V.jpg",
+    "keywords": [
+      "santhosh kumar c v",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-17",
+    "audience": "public",
+    "title": "Divya P",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: divyashreeharsha11@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/110.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Divya P.jpg",
+    "keywords": [
+      "divya p",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-18",
+    "audience": "public",
+    "title": "Kumuda V",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/206.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Kumuda V.jpg",
+    "keywords": [
+      "kumuda v",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-19",
+    "audience": "public",
+    "title": "Asharani G S",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: asharanigs2@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/222.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Asharani G S.jpg",
+    "keywords": [
+      "asharani g s",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-20",
+    "audience": "public",
+    "title": "Divyadarshini M",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: divyadarshini145@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/223.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Divyadarshini M.jpg",
+    "keywords": [
+      "divyadarshini m",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-21",
+    "audience": "public",
+    "title": "Kiran Juneja J",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: kiranjunejaj@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/224.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Kiran Juneja J.jpg",
+    "keywords": [
+      "kiran juneja j",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-civil-22",
+    "audience": "public",
+    "title": "Anusha G K",
+    "content": "Assistant Professor, Department of Civil Engineering, PESCE Mandya. Email: anushagk@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/2/faculty/320.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Anusha G K.jpg",
+    "keywords": [
+      "anusha g k",
+      "civil engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-1",
+    "audience": "public",
+    "title": "Dr Gopiya Naik S",
+    "content": "Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: sgopiyanaik@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/29.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr Gopiya Naik S.jpg",
+    "keywords": [
+      "dr gopiya naik s",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-2",
+    "audience": "public",
+    "title": "Dr. Mahesh Kumar K M",
+    "content": "Associate Professor (CAS) and HOD, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: maheshkm@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/74.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Mahesh Kumar K M.jpg",
+    "keywords": [
+      "dr. mahesh kumar k m",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-3",
+    "audience": "public",
+    "title": "B N Harish",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: bn.harish@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/75.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "B N Harish.jpg",
+    "keywords": [
+      "b n harish",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-4",
+    "audience": "public",
+    "title": "Dr. D M Srinivasa",
+    "content": "Associate Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: dmsrinivasa@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/76.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. D M Srinivasa.jpg",
+    "keywords": [
+      "dr. d m srinivasa",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-5",
+    "audience": "public",
+    "title": "Dr. C Sunil Kumar",
+    "content": "Associate Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: csunilkumar@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/77.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. C Sunil Kumar.jpg",
+    "keywords": [
+      "dr. c sunil kumar",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-6",
+    "audience": "public",
+    "title": "Manohara H.C",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: hcmanohara@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/78.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Manohara H.C.jpg",
+    "keywords": [
+      "manohara h.c",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-7",
+    "audience": "public",
+    "title": "Dr. Chethan H R",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: chethanhr@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/85.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Chethan H R.jpg",
+    "keywords": [
+      "dr. chethan h r",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-8",
+    "audience": "public",
+    "title": "Anusha M K",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: anushamk@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/81.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Anusha M K.jpg",
+    "keywords": [
+      "anusha m k",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-9",
+    "audience": "public",
+    "title": "Malashree K K",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: malashree@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/322.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Malashree K K.jpg",
+    "keywords": [
+      "malashree k k",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-10",
+    "audience": "public",
+    "title": "Hemalatha B",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: hemalathab@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/354.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Hemalatha B.jpg",
+    "keywords": [
+      "hemalatha b",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-11",
+    "audience": "public",
+    "title": "Anand Raj S",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: anandraj7470@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/355.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Anand Raj S.jpg",
+    "keywords": [
+      "anand raj s",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-12",
+    "audience": "public",
+    "title": "Srinath M S",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: srinathms@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/360.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Srinath M S.jpg",
+    "keywords": [
+      "srinath m s",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-13",
+    "audience": "public",
+    "title": "Pragathi K S",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: Pragathi@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/361.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Pragathi K S.jpg",
+    "keywords": [
+      "pragathi k s",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-eee-14",
+    "audience": "public",
+    "title": "Sukanya H N",
+    "content": "Assistant Professor, Department of Electrical & Electronics Engineering, PESCE Mandya. Email: sukanyahn@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/7/faculty/363.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Sukanya H N.jpg",
+    "keywords": [
+      "sukanya h n",
+      "electrical & electronics engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-1",
+    "audience": "public",
+    "title": "Dr. M Subramanyam",
+    "content": "Associate Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: msubramanyam71@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/141.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. M Subramanyam.jpg",
+    "keywords": [
+      "dr. m subramanyam",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-2",
+    "audience": "public",
+    "title": "Dr. Jayanth J",
+    "content": "Associate Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: jayanth@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/350.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Jayanth J.jpg",
+    "keywords": [
+      "dr. jayanth j",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-3",
+    "audience": "public",
+    "title": "Dr. B S Nanda",
+    "content": "Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: bsnanda@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/140.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. B S Nanda.jpg",
+    "keywords": [
+      "dr. b s nanda",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-4",
+    "audience": "public",
+    "title": "Kumar N Krishnamurthy",
+    "content": "Associate Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: pes_krishna@yahoo.co.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/148.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Kumar N Krishnamurthy.jpg",
+    "keywords": [
+      "kumar n krishnamurthy",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-5",
+    "audience": "public",
+    "title": "Dr. M J Anand",
+    "content": "Associate Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: anandmj@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/143.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. M J Anand.jpg",
+    "keywords": [
+      "dr. m j anand",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-6",
+    "audience": "public",
+    "title": "Dr. Mahesh Gowda N M",
+    "content": "Associate Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: nmmaheshgowda@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/291.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Mahesh Gowda N M.jpg",
+    "keywords": [
+      "dr. mahesh gowda n m",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-7",
+    "audience": "public",
+    "title": "Dr. R Manjunatha",
+    "content": "Associate Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: rmanjunatha@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/146.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. R Manjunatha.jpg",
+    "keywords": [
+      "dr. r manjunatha",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-8",
+    "audience": "public",
+    "title": "Dr. Mahesh",
+    "content": "Associate Professor & HOD, Department of Electronics & Communication Engineering, PESCE Mandya. Email: mahesh@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/147.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Mahesh.jpg",
+    "keywords": [
+      "dr. mahesh",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-9",
+    "audience": "public",
+    "title": "Yashwanth B",
+    "content": "Assistant Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: yashwanthbraj@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/166.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Yashwanth B.jpg",
+    "keywords": [
+      "yashwanth b",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ece-10",
+    "audience": "public",
+    "title": "Dr. Punith Kumar M B",
+    "content": "Professor, Department of Electronics & Communication Engineering, PESCE Mandya. Email: punithpes@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/6/faculty/139.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Punith Kumar M B.jpg",
+    "keywords": [
+      "dr. punith kumar m b",
+      "electronics & communication engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ip-1",
+    "audience": "public",
+    "title": "Dr. H M Nanjundaswamy",
+    "content": "Professor, Department of Industrial & Production Engineering, PESCE Mandya. Email: hmnanjunda@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/8/faculty/30.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. H M Nanjundaswamy.jpg",
+    "keywords": [
+      "dr. h m nanjundaswamy",
+      "industrial & production engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ip-2",
+    "audience": "public",
+    "title": "Dr. N L Murali Krishna",
+    "content": "Professor & HOD, Department of Industrial & Production Engineering, PESCE Mandya. Email: muralipesce@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/8/faculty/67.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. N L Murali Krishna.jpg",
+    "keywords": [
+      "dr. n l murali krishna",
+      "industrial & production engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ip-3",
+    "audience": "public",
+    "title": "M A Venugopal",
+    "content": "Assistant Professor, Department of Industrial & Production Engineering, PESCE Mandya. Email: venugopalma@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/8/faculty/68.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "M A Venugopal.jpg",
+    "keywords": [
+      "m a venugopal",
+      "industrial & production engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ip-4",
+    "audience": "public",
+    "title": "M. Sreenivasa",
+    "content": "Assistant Professor, Department of Industrial & Production Engineering, PESCE Mandya. Email: msreenivasa@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/8/faculty/69.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "M. Sreenivasa.jpg",
+    "keywords": [
+      "m. sreenivasa",
+      "industrial & production engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ip-5",
+    "audience": "public",
+    "title": "Dr. Raghu S",
+    "content": "Assistant Professor, Department of Industrial & Production Engineering, PESCE Mandya. Email: raghus719@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/8/faculty/70.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Raghu S.jpg",
+    "keywords": [
+      "dr. raghu s",
+      "industrial & production engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ip-6",
+    "audience": "public",
+    "title": "Sujana N",
+    "content": "Assistant Professor, Department of Industrial & Production Engineering, PESCE Mandya. Email: sujannmysore@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/8/faculty/71.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Sujana N.jpg",
+    "keywords": [
+      "sujana n",
+      "industrial & production engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ip-7",
+    "audience": "public",
+    "title": "Ms Archana G",
+    "content": "Assistant Professor, Department of Industrial & Production Engineering, PESCE Mandya. Email: 03g.archana@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/8/faculty/73.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Ms Archana G.jpg",
+    "keywords": [
+      "ms archana g",
+      "industrial & production engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-1",
+    "audience": "public",
+    "title": "Dr. Minavathi",
+    "content": "Professor, Department of Information Science & Engineering, PESCE Mandya. Email: minavathi@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/340.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Minavathi.jpg",
+    "keywords": [
+      "dr. minavathi",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-2",
+    "audience": "public",
+    "title": "Dr. M R Suresh",
+    "content": "Professor, Department of Information Science & Engineering, PESCE Mandya. Email: sooryodaya69@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/59.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. M R Suresh.jpg",
+    "keywords": [
+      "dr. m r suresh",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-3",
+    "audience": "public",
+    "title": "Dr. T.S. Prabhakar",
+    "content": "Associate Professor & HOD, Department of Information Science & Engineering, PESCE Mandya. Email: prabhakarts@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/62.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. T.S. Prabhakar.jpg",
+    "keywords": [
+      "dr. t.s. prabhakar",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-4",
+    "audience": "public",
+    "title": "Dr. Bramesh S.M.",
+    "content": "Associate Professor, Department of Information Science & Engineering, PESCE Mandya. Email: smb@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/63.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Bramesh S.M..jpg",
+    "keywords": [
+      "dr. bramesh s.m.",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-5",
+    "audience": "public",
+    "title": "Dr. Rakshith N",
+    "content": "Associate Professor, Department of Information Science & Engineering, PESCE Mandya. Email: rakshithn@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/64.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Rakshith N.jpg",
+    "keywords": [
+      "dr. rakshith n",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-6",
+    "audience": "public",
+    "title": "Harshith K.S.",
+    "content": "Assistant Professor, Department of Information Science & Engineering, PESCE Mandya. Email: harshithks1@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/66.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Harshith K.S..jpg",
+    "keywords": [
+      "harshith k.s.",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-7",
+    "audience": "public",
+    "title": "Ruchitha K.J",
+    "content": "Assistant Professor, Department of Information Science & Engineering, PESCE Mandya. Email: ruchithakj@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/337.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Ruchitha K.J.jpg",
+    "keywords": [
+      "ruchitha k.j",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-8",
+    "audience": "public",
+    "title": "Nandish J",
+    "content": "Assistant Professor, Department of Information Science & Engineering, PESCE Mandya. Email: nandish@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/292.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Nandish J.jpg",
+    "keywords": [
+      "nandish j",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-ise-9",
+    "audience": "public",
+    "title": "Sushmitha S R",
+    "content": "Assistant Professor, Department of Information Science & Engineering, PESCE Mandya. Email: sushmithasr@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/9/faculty/338.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Sushmitha S R.jpg",
+    "keywords": [
+      "sushmitha s r",
+      "information science & engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-auto-1",
+    "audience": "public",
+    "title": "Dr. N Jagadeesh",
+    "content": "Associate Professor & HOD, Department of Automobile Engineering, PESCE Mandya. Email: njagansn@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/1/faculty/2.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. N Jagadeesh.jpg",
+    "keywords": [
+      "dr. n jagadeesh",
+      "automobile engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-auto-2",
+    "audience": "public",
+    "title": "Srikanth G D",
+    "content": "Assistant Professor, Department of Automobile Engineering, PESCE Mandya. Email: srikanthgd@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/1/faculty/3.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Srikanth G D.jpg",
+    "keywords": [
+      "srikanth g d",
+      "automobile engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-auto-3",
+    "audience": "public",
+    "title": "Akshay R N",
+    "content": "Assistant Professor, Department of Automobile Engineering, PESCE Mandya. Email: akshaynataraju@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/1/faculty/4.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Akshay R N.jpg",
+    "keywords": [
+      "akshay r n",
+      "automobile engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-auto-4",
+    "audience": "public",
+    "title": "Anand Raj S",
+    "content": "Assistant Professor, Department of Automobile Engineering, PESCE Mandya. Email: anandraj7470@gmail.com.",
+    "fileData": "https://pesce.ac.in/admin/photo/1/faculty/202.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Anand Raj S.jpg",
+    "keywords": [
+      "anand raj s",
+      "automobile engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-rai-1",
+    "audience": "public",
+    "title": "Dr. Gurupavan H R",
+    "content": "Associate Professor & HOD, Department of Robotics and Artificial Intelligence Engineering, PESCE Mandya. Email: gurupavanhr@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/27/faculty/298.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Gurupavan H R.jpg",
+    "keywords": [
+      "dr. gurupavan h r",
+      "robotics and artificial intelligence engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-rai-2",
+    "audience": "public",
+    "title": "Dr. C K Vikram",
+    "content": "Assistant Professor, Department of Robotics and Artificial Intelligence Engineering, PESCE Mandya. Email: vikramck@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/27/faculty/331.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. C K Vikram.jpg",
+    "keywords": [
+      "dr. c k vikram",
+      "robotics and artificial intelligence engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  },
+  {
+    "id": "faculty-rai-3",
+    "audience": "public",
+    "title": "Dr. Raghavendra S",
+    "content": "Assistant Professor, Department of Robotics and Artificial Intelligence Engineering, PESCE Mandya. Email: raghavendras@pesce.ac.in.",
+    "fileData": "https://pesce.ac.in/admin/photo/27/faculty/332.jpg",
+    "fileType": "image/jpeg",
+    "fileName": "Dr. Raghavendra S.jpg",
+    "keywords": [
+      "dr. raghavendra s",
+      "robotics and artificial intelligence engineering",
+      "faculty",
+      "professor",
+      "teacher",
+      "staff"
+    ]
+  }
+]

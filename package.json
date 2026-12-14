@@ -1,0 +1,12 @@
+{
+  "name": "pesce-assistant-server",
+  "version": "1.0.0",
+  "description": "PESCE Assistant - shared server-backed version (zero dependencies, just Node built-ins)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
